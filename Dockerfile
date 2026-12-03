@@ -61,7 +61,7 @@ RUN addgroup -g "${ARGOCD_USER_ID}" argocd && \
 # -----------------------------------------------------------------------------
 
 # renovate: datasource=github-releases depName=FiloSottile/age
-ARG AGE_VERSION="v1.3.2"
+ARG AGE_VERSION="v1.4.0"
 
 # renovate: datasource=github-releases depName=helm/helm
 ARG HELM_VERSION="v4.3.2"

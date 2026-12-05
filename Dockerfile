@@ -85,7 +85,7 @@ ARG KUBECTL_VERSION="v1.37.3"
 ARG KUBESEAL_VERSION="0.41.2"
 
 # renovate: datasource=github-releases depName=databus23/helm-diff extractVersion=^v(?<version>.*)$
-ARG HELM_DIFF_VERSION="3.15.15"
+ARG HELM_DIFF_VERSION="3.15.16"
 
 # renovate: datasource=github-releases depName=aslafy-z/helm-git extractVersion=^v(?<version>.*)$
 ARG HELM_GIT_VERSION="1.5.2"

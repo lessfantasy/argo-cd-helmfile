@@ -64,7 +64,7 @@ RUN addgroup -g "${ARGOCD_USER_ID}" argocd && \
 ARG AGE_VERSION="v1.4.0"
 
 # renovate: datasource=github-releases depName=helm/helm
-ARG HELM_VERSION="v4.3.2"
+ARG HELM_VERSION="v4.3.3"
 
 # renovate: datasource=github-releases depName=helmfile/helmfile extractVersion=^v(?<version>.*)$
 ARG HELMFILE_VERSION="1.8.7"

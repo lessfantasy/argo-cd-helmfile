@@ -67,7 +67,7 @@ ARG AGE_VERSION="v1.4.0"
 ARG HELM_VERSION="v4.3.3"
 
 # renovate: datasource=github-releases depName=helmfile/helmfile extractVersion=^v(?<version>.*)$
-ARG HELMFILE_VERSION="1.8.7"
+ARG HELMFILE_VERSION="1.9.0"
 
 # renovate: datasource=github-releases depName=kubernetes-sigs/kustomize extractVersion=^kustomize/v(?<version>.*)$
 ARG KUSTOMIZE_VERSION="5.8.3"
